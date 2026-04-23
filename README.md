@@ -23,7 +23,7 @@ sudo apt install curl jq bc awk
 
 ```bash
 # Pobierz skrypt
-curl -O https://example.com/ollama_benchmark.sh   # lub skopiuj ręcznie
+curl -O https://github.com/martini40ko2/ollama-llm-benchmark/blob/main/ollama_benchmark.sh # lub skopiuj ręcznie
 
 # Nadaj uprawnienia do wykonania
 chmod +x ollama_benchmark.sh
